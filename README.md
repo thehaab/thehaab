@@ -4,7 +4,7 @@
 
 I build and maintain websites and business applications for small businesses and nonprofits. I also work alongside the people who use them, from volunteers publishing event schedules to front desk staff tracking down an invoice after a migration.
 
-**[Explore the Travis Technology portfolio](https://github.com/thehaab/TravisTechnology-Portfolio)** · Five case studies, code samples and maintenance guides
+**[Explore the Travis Technology portfolio](https://github.com/thehaab/TravisTechnology-Portfolio)** · Six case studies, code samples and maintenance guides
 
 ## Live websites
 
@@ -13,6 +13,7 @@ I build and maintain websites and business applications for small businesses and
 
 ## Work in practice
 
+- **[Business Platform](https://github.com/thehaab/TravisTechnology-Portfolio#06--business-platform).** I’m developing a Rust and PostgreSQL application with organization-specific customer records and an audit log.
 - **[Connect Guadalupe](https://github.com/thehaab/TravisTechnology-Portfolio#02--connect-guadalupe).** I built the original interagency directory, designed the logo and led technical planning for a nonprofit resource hub.
 - **[Logo design](https://github.com/thehaab/TravisTechnology-Portfolio#logo-design).** My work includes Travis Technology, Connect Guadalupe and Fox Den Games.
 - **Nonprofit communications.** I built the Community Cycles Seguin website, manage newsletter campaigns and introduced tools for tracking volunteers and inventory. The [archived source code](https://github.com/thehaab/communitycycles) shows an earlier version of the project.
