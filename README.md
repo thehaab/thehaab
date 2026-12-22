@@ -22,7 +22,6 @@ I build and maintain websites and business applications for small businesses and
 
 | Project | What to explore |
 | --- | --- |
-| [Guadalupe County Interagency Directory](https://github.com/thehaab/GuadalupeInteragency) | A searchable directory that groups contacts by organization using plain JavaScript |
 | [React storefront](https://github.com/thehaab/eCommerceAppFE) and [Express API](https://github.com/thehaab/eCommerceAppBE) | How customer checkout and store administration connect to a MongoDB backend |
 | [m3Widget](https://github.com/thehaab/m3Widget) | A Linux gesture launcher that preserves normal middle-click behavior |
 
