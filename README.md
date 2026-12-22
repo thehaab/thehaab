@@ -6,9 +6,14 @@ I build and maintain websites and business applications for small businesses and
 
 **[Explore the Travis Technology portfolio](https://github.com/thehaab/TravisTechnology-Portfolio)** · Five case studies, code samples and maintenance guides
 
+## Live websites
+
+[McQueeney Lions Club](https://mcqueeneylionsclub.org/) · [Community Cycles Seguin](https://communitycyclesseguin.org/)  
+[Charlie’s Daughter](https://charliesdaughter.restaurant/) · [Green Spoke Cycles](https://travistechnology.net/GreenSpokeCycles/) · [Travis Technology](https://travistechnology.net/)
+
 ## Work in practice
 
-- **Nonprofit communications.** I built the Community Cycles Seguin website, manage newsletter campaigns and introduced tools for tracking volunteers and inventory. The [archived website](https://github.com/thehaab/communitycycles) shows an earlier version of the project.
+- **Nonprofit communications.** I built the Community Cycles Seguin website, manage newsletter campaigns and introduced tools for tracking volunteers and inventory. The [archived source code](https://github.com/thehaab/communitycycles) shows an earlier version of the project.
 - **WordPress development.** For McQueeney Lions Club, I customized the Astra theme and built plugins. I reorganized the site around two common questions — when does bingo start, and how do I rent the hall?
 - **Payments and automation.** I integrated Stripe into the Travis Technology website and automated its e-commerce workflow.
 - **Application support.** I support a PHP billing system on Windows IIS. After a data migration, I traced older invoices across SQLite records and found transactions filed under two versions of the same customer name.
