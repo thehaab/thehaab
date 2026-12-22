@@ -4,6 +4,8 @@
 
 I build and maintain websites and business applications for small businesses and nonprofits. I also work alongside the people who use them, from volunteers publishing event schedules to front desk staff tracking down an invoice after a migration.
 
+**[Explore the Travis Technology portfolio](https://github.com/thehaab/TravisTechnology-Portfolio)** · Five case studies, code samples and maintenance guides
+
 ## Work in practice
 
 - **Nonprofit communications.** I built the Community Cycles Seguin website, manage newsletter campaigns and introduced tools for tracking volunteers and inventory. The [archived website](https://github.com/thehaab/communitycycles) shows an earlier version of the project.
